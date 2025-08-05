@@ -1,0 +1,18 @@
+# General
+.DS_Store
+node_modules/
+.env
+*.log
+__pycache__/
+*.pyc
+*.sqlite3
+*.db
+
+# VSCode
+.vscode/
+
+# Ollama
+ollama_models/
+
+# Virtualenv
+venv/
